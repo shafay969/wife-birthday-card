@@ -1,394 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>For Amna Hassan — Happy Birthday</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Petit+Formal+Script&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --night:#0B1533;
-    --night-2:#16244F;
-    --gold:#D9A94E;
-    --gold-lt:#F1D690;
-    --gold-dp:#9E7526;
-    --ivory:#F8F0E2;
-    --ivory-2:#EFE3CE;
-    --rose:#B44E72;
-    --rose-lt:#E39BB2;
-    --emerald:#2C6B5B;
-    --ink:#3B2A20;
-  }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>For Hassan — Happy Birthday, My Love | From Amna</title>
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/src/styles/main.css" />
 
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-
-  body{
-    min-height:100dvh;
-    background:
-      radial-gradient(120% 90% at 50% 0%, var(--night-2) 0%, var(--night) 55%, #060C1F 100%);
-    color:var(--ivory);
-    font-family:"Cormorant Garamond", Georgia, serif;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:32px 18px 48px;
-    overflow-x:hidden;
-  }
-
-  /* ---- jaali lattice backdrop ---- */
-  .jaali{
-    position:fixed; inset:0; z-index:0;
-    opacity:.16; pointer-events:none;
-  }
-  .vignette{
-    position:fixed; inset:0; z-index:1; pointer-events:none;
-    background:radial-gradient(70% 55% at 50% 45%, transparent 0%, rgba(4,8,20,.78) 100%);
-  }
-
-  /* ---- stage ---- */
-  .stage{position:relative; z-index:2; width:100%; max-width:620px}
-
-  .card-wrap{perspective:2000px}
-
-  .card{
-    position:relative;
-    border-radius:6px;
-    box-shadow:0 40px 90px -30px rgba(0,0,0,.85), 0 0 0 1px rgba(217,169,78,.22);
-    transform-style:preserve-3d;
-  }
-
-  /* ---- inside of the card ---- */
-  .inside{
-    position:relative;
-    background:
-      radial-gradient(90% 60% at 50% 0%, #FCF6EA 0%, var(--ivory) 45%, var(--ivory-2) 100%);
-    border-radius:6px;
-    padding:52px 40px 44px;
-    text-align:center;
-    color:var(--ink);
-    opacity:0;
-    transform:translateY(10px);
-    transition:opacity .9s ease .55s, transform 1.1s cubic-bezier(.2,.7,.2,1) .55s;
-    overflow:hidden;
-  }
-  .card.open .inside{opacity:1; transform:none}
-
-  /* gold rule frame */
-  .inside::before{
-    content:"";
-    position:absolute; inset:14px;
-    border:1px solid rgba(158,117,38,.35);
-    border-radius:3px;
-    pointer-events:none;
-  }
-  .inside::after{
-    content:"";
-    position:absolute; inset:19px;
-    border:1px solid rgba(158,117,38,.16);
-    border-radius:2px;
-    pointer-events:none;
-  }
-
-  .arch{display:block; margin:0 auto 6px; width:96px; height:auto}
-
-  .eyebrow{
-    font-family:"Jost", system-ui, sans-serif;
-    font-weight:400;
-    font-size:10.5px;
-    letter-spacing:.42em;
-    text-transform:uppercase;
-    color:var(--gold-dp);
-    margin:0 0 22px;
-    padding-left:.42em;
-  }
-
-  .urdu{
-    font-family:"Noto Nastaliq Urdu", serif;
-    direction:rtl;
-    font-size:26px;
-    line-height:2.1;
-    color:var(--emerald);
-    margin:0 0 6px;
-  }
-
-  .name{
-    font-family:"Italiana", "Cormorant Garamond", serif;
-    font-size:clamp(42px, 11vw, 74px);
-    line-height:1.02;
-    letter-spacing:.02em;
-    margin:2px 0 0;
-    background:linear-gradient(175deg, #B98A2E 0%, #E7C471 38%, #96691C 72%, #D8AE58 100%);
-    -webkit-background-clip:text;
-    background-clip:text;
-    color:transparent;
-  }
-
-  .divider{display:flex; align-items:center; gap:14px; margin:26px auto 24px; max-width:270px}
-  .divider span{flex:1; height:1px; background:linear-gradient(90deg, transparent, rgba(158,117,38,.55), transparent)}
-  .divider .dot{flex:none; width:7px; height:7px; background:var(--rose); transform:rotate(45deg); border-radius:1px}
-
-  .note{
-    font-size:19.5px;
-    line-height:1.78;
-    font-weight:300;
-    color:#4A362A;
-    margin:0 auto;
-    max-width:42ch;
-  }
-  .note p{margin:0 0 15px}
-  .note p:last-child{margin-bottom:0}
-  .note em{font-style:italic; color:var(--rose)}
-
-  .sign-off{margin-top:32px}
-  .sign-off .from{
-    font-family:"Jost", sans-serif;
-    font-size:9.5px; letter-spacing:.4em; text-transform:uppercase;
-    color:rgba(59,42,32,.5);
-    margin:0 0 6px; padding-left:.4em;
-  }
-  .sign-off .who{
-    font-family:"Petit Formal Script", cursive;
-    font-size:29px;
-    color:var(--ink);
-    line-height:1.3;
-  }
-
-  .replay{
-    margin-top:30px;
-    background:none; border:0;
-    font-family:"Jost", sans-serif;
-    font-size:9.5px; letter-spacing:.3em; text-transform:uppercase;
-    color:rgba(59,42,32,.42);
-    cursor:pointer; padding:8px;
-  }
-  .replay:hover{color:var(--rose)}
-
-  /* ---- cover ---- */
-  .cover{
-    position:absolute; inset:0; z-index:6;
-    border-radius:6px;
-    background:
-      linear-gradient(150deg, #1B2A5C 0%, #0C1738 48%, #16224A 100%);
-    transform-origin:left center;
-    transform:rotateY(0deg);
-    transition:transform 1.5s cubic-bezier(.55,.05,.2,1), box-shadow 1.5s ease;
-    backface-visibility:hidden;
-    box-shadow:inset 0 0 90px rgba(0,0,0,.5);
-    display:flex; flex-direction:column; align-items:center; justify-content:center;
-    gap:26px; padding:40px 28px;
-    border:0;
-    width:100%;
-    cursor:pointer;
-    font:inherit; color:inherit;
-  }
-  .card.open .cover{transform:rotateY(-168deg); box-shadow:none; pointer-events:none}
-
-  .cover-frame{
-    position:absolute; inset:16px;
-    border:1px solid rgba(217,169,78,.4);
-    border-radius:3px;
-    pointer-events:none;
-  }
-  .cover-frame::after{
-    content:"";
-    position:absolute; inset:5px;
-    border:1px solid rgba(217,169,78,.16);
-    border-radius:2px;
-  }
-
-  .cover-label{
-    font-family:"Jost", sans-serif;
-    font-size:10px; letter-spacing:.45em; text-transform:uppercase;
-    color:rgba(241,214,144,.62);
-    padding-left:.45em;
-  }
-  .cover-title{
-    font-family:"Italiana", serif;
-    font-size:clamp(30px, 8vw, 46px);
-    letter-spacing:.04em;
-    color:var(--gold-lt);
-    line-height:1.1;
-    text-align:center;
-  }
-
-  .seal{
-    position:relative;
-    width:88px; height:88px; border-radius:50%;
-    background:radial-gradient(circle at 34% 28%, #C9648A 0%, #A63F65 45%, #7C2745 100%);
-    box-shadow:0 12px 26px -8px rgba(0,0,0,.75), inset 0 -3px 8px rgba(0,0,0,.35), inset 0 3px 6px rgba(255,255,255,.18);
-    display:grid; place-items:center;
-    font-family:"Italiana", serif;
-    font-size:26px; letter-spacing:.08em;
-    color:rgba(255,232,240,.92);
-    animation:breathe 3.4s ease-in-out infinite;
-  }
-  .seal::before{
-    content:""; position:absolute; inset:7px; border-radius:50%;
-    border:1px dashed rgba(255,220,232,.35);
-  }
-  @keyframes breathe{
-    0%,100%{transform:scale(1)}
-    50%{transform:scale(1.045)}
-  }
-  .cover:hover .seal{filter:brightness(1.08)}
-
-  .hint{
-    font-family:"Jost", sans-serif;
-    font-size:9.5px; letter-spacing:.36em; text-transform:uppercase;
-    color:rgba(241,214,144,.45);
-    padding-left:.36em;
-  }
-
-  .cover:focus-visible{outline:2px solid var(--gold-lt); outline-offset:4px}
-  .replay:focus-visible{outline:1px solid var(--rose); outline-offset:3px}
-
-  /* ---- petals ---- */
-  .petal{
-    position:fixed; top:-40px; z-index:9; pointer-events:none;
-    width:11px; height:14px;
-    border-radius:80% 10% 80% 10%;
-    opacity:0;
-  }
-
-  @media (max-width:520px){
-    .inside{padding:42px 24px 34px}
-    .note{font-size:17.5px}
-    .urdu{font-size:21px}
-    .seal{width:74px; height:74px; font-size:22px}
-    .sign-off .who{font-size:25px}
-  }
-
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none !important}
-    .cover{transition:opacity .4s ease}
-    .card.open .cover{transform:none; opacity:0; visibility:hidden}
-    .inside{transition:opacity .4s ease}
-  }
-</style>
+  <!-- Import Maps for ES module loading -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "gsap": "https://unpkg.com/gsap@3.12.5/index.js",
+        "canvas-confetti": "https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/+esm"
+      }
+    }
+  </script>
 </head>
 <body>
+  <!-- 3D Canvas Background -->
+  <canvas id="webgl-canvas"></canvas>
 
-<svg class="jaali" aria-hidden="true">
-  <defs>
-    <pattern id="ogee" width="88" height="152" patternUnits="userSpaceOnUse">
-      <g fill="none" stroke="#D9A94E" stroke-width="1">
-        <path d="M44 0 C 88 26, 88 50, 44 76 C 0 102, 0 126, 44 152"/>
-        <path d="M44 0 C 0 26, 0 50, 44 76 C 88 102, 88 126, 44 152"/>
-        <path d="M0 76 C 22 62, 22 90, 44 76 C 66 62, 66 90, 88 76"/>
-        <circle cx="44" cy="76" r="4"/>
-        <circle cx="44" cy="0" r="3"/>
-        <circle cx="44" cy="152" r="3"/>
-      </g>
-    </pattern>
-  </defs>
-  <rect width="100%" height="100%" fill="url(#ogee)"/>
-</svg>
-<div class="vignette" aria-hidden="true"></div>
-
-<main class="stage">
-  <div class="card-wrap">
-    <div class="card" id="card">
-
-      <article class="inside" id="inside">
-        <svg class="arch" viewBox="0 0 120 34" aria-hidden="true">
-          <g fill="none" stroke="#9E7526" stroke-width="1.1">
-            <path d="M8 32 C 8 12, 60 -6, 60 14 C 60 -6, 112 12, 112 32"/>
-            <path d="M60 14 L60 26"/>
-          </g>
-          <circle cx="60" cy="10" r="3.2" fill="#B44E72"/>
-          <circle cx="8" cy="32" r="2" fill="#9E7526"/>
-          <circle cx="112" cy="32" r="2" fill="#9E7526"/>
-        </svg>
-
-        <p class="eyebrow">For my wife</p>
-
-        <p class="urdu" lang="ur">سالگرہ مبارک ہو</p>
-
-        <h1 class="name">Amna&nbsp;Hassan</h1>
-
-        <div class="divider" aria-hidden="true">
-          <span></span><i class="dot"></i><span></span>
-        </div>
-
-        <div class="note">
-          <p>Some people make a house feel like somewhere you want to hurry back to. You have done that every single day, without ever making it look like effort.</p>
-          <p>Every year with you has been better than the one before it — quieter in the places that needed quiet, and warmer everywhere else.</p>
-          <p>Today belongs entirely to you. I just get to be the lucky one standing beside you. <em>Happy birthday, my love.</em></p>
-        </div>
-
-        <div class="sign-off">
-          <p class="from">Always yours</p>
-          <p class="who">Mirza Hassan Rafique</p>
-        </div>
-
-        <button class="replay" id="replay" type="button">Close the card</button>
-      </article>
-
-      <button class="cover" id="cover" type="button" aria-expanded="false" aria-controls="inside">
-        <span class="cover-frame" aria-hidden="true"></span>
-        <span class="cover-label">Happy Birthday</span>
-        <span class="cover-title">Amna Hassan</span>
-        <span class="seal" aria-hidden="true">MH</span>
-        <span class="hint">Tap the seal to open</span>
-      </button>
-
-    </div>
+  <!-- Audio Controls Floating Widget -->
+  <div class="audio-control-bar">
+    <button id="audio-toggle-btn" class="glass-btn" aria-label="Toggle Background Music">
+      <span class="audio-icon" id="audio-icon">🎵</span>
+      <span class="audio-label">Sound On</span>
+    </button>
   </div>
-</main>
 
-<script>
-  const card = document.getElementById('card');
-  const cover = document.getElementById('cover');
-  const replay = document.getElementById('replay');
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const colors = ['#E39BB2', '#B44E72', '#F1D690', '#D9A94E', '#C9648A'];
+  <!-- Stage Navigation & Progress Indicators -->
+  <nav class="stage-nav" aria-label="Experience Progress">
+    <div class="step-dot active" data-step="1" title="The Envelope"></div>
+    <div class="step-line"></div>
+    <div class="step-dot" data-step="2" title="Make A Wish"></div>
+    <div class="step-line"></div>
+    <div class="step-dot" data-step="3" title="Our Memories"></div>
+    <div class="step-line"></div>
+    <div class="step-dot" data-step="4" title="Love Note"></div>
+  </nav>
 
-  function dropPetals(count) {
-    if (reduce) return;
-    for (let i = 0; i < count; i++) {
-      const p = document.createElement('div');
-      p.className = 'petal';
-      p.style.left = Math.random() * 100 + 'vw';
-      p.style.background = colors[Math.floor(Math.random() * colors.length)];
-      const size = 8 + Math.random() * 9;
-      p.style.width = size + 'px';
-      p.style.height = size * 1.25 + 'px';
-      document.body.appendChild(p);
+  <!-- Main Multi-Page Container -->
+  <main class="experience-container">
 
-      const drift = (Math.random() - 0.5) * 220;
-      const dur = 5200 + Math.random() * 4200;
-      const spin = 360 + Math.random() * 540;
+    <!-- STAGE 1: 3D LUXURY WAX-SEALED ENVELOPE -->
+    <section id="stage-1" class="stage-view active">
+      <div class="stage-content glass-card">
+        <div class="stage-header">
+          <span class="badge-gold">Exclusive Birthday Card</span>
+          <h1 class="glow-title">Happy Birthday,<br><span class="highlight-gold">Hassan</span></h1>
+          <p class="subtitle">A special luxury 3D experience created with endless love by your wife, <strong>Amna</strong>.</p>
+        </div>
 
-      const anim = p.animate([
-        { transform: 'translate(0,0) rotate(0deg)', opacity: 0 },
-        { opacity: .85, offset: .12 },
-        { opacity: .8, offset: .75 },
-        { transform: `translate(${drift}px, 105vh) rotate(${spin}deg)`, opacity: 0 }
-      ], { duration: dur, delay: Math.random() * 2600, easing: 'cubic-bezier(.35,.1,.6,1)' });
+        <div class="seal-prompt-box">
+          <div class="pulse-ring"></div>
+          <button id="break-seal-btn" class="gold-shimmer-btn">
+            <span class="btn-icon">💌</span>
+            <span class="btn-text">Touch to Break Wax Seal</span>
+          </button>
+          <p class="interactive-hint">✦ Drag/Touch anywhere to rotate in 3D ✦</p>
+        </div>
+      </div>
+    </section>
 
-      anim.onfinish = () => p.remove();
-    }
-  }
+    <!-- STAGE 2: INTERACTIVE 3D BIRTHDAY CAKE & CANDLE BLOW -->
+    <section id="stage-2" class="stage-view">
+      <div class="stage-content glass-card center-align cake-stage-card">
+        <div class="stage-header">
+          <span class="badge-gold">Step 2: Make A Birthday Wish</span>
+          <h2 class="section-title">Blow Out The Candles</h2>
+          <p class="subtitle">Blow softly into your microphone or tap the flickering flames to extinguish them!</p>
+        </div>
 
-  function open() {
-    if (card.classList.contains('open')) return;
-    card.classList.add('open');
-    cover.setAttribute('aria-expanded', 'true');
-    setTimeout(() => dropPetals(26), 500);
-    setTimeout(() => replay.focus({ preventScroll: true }), 1800);
-  }
+        <!-- Visual Cake Display Area -->
+        <div class="cake-display-hero">
+          <div class="cake-glow-backplate"></div>
+        </div>
 
-  function close() {
-    card.classList.remove('open');
-    cover.setAttribute('aria-expanded', 'false');
-    setTimeout(() => cover.focus({ preventScroll: true }), 300);
-  }
+        <div class="cake-interaction-area">
+          <div id="candle-status" class="candle-status-badge">
+            <span class="status-dot burning"></span>
+            <span id="status-text">Candles Burning (Blow into Mic or Tap Below)</span>
+          </div>
 
-  cover.addEventListener('click', open);
-  replay.addEventListener('click', close);
-</script>
+          <div class="action-buttons-row">
+            <button id="mic-blow-btn" class="glass-btn glow">
+              <span class="icon">🎙️</span>
+              <span id="mic-btn-text">Enable Mic to Blow</span>
+            </button>
+            <button id="tap-blow-btn" class="gold-shimmer-btn">
+              <span class="icon">🎂</span>
+              <span>Tap to Blow Candles</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="cake-celebration-msg" class="celebration-banner hidden">
+          <h3>✨ Wish Granted! ✨</h3>
+          <p>May your year be as sweet and luminous as your smile.</p>
+          <button id="goto-stage-3-btn" class="next-stage-btn glow-gold">
+            <span>Explore Our Memories ➔</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 3: 3D FLOATING MEMORIES POLAROID GALLERY -->
+    <section id="stage-3" class="stage-view">
+      <div class="stage-content gallery-container">
+        <div class="stage-header text-center">
+          <span class="badge-gold">Step 3: Our Precious Moments</span>
+          <h2 class="section-title">Amna & Hassan Memories</h2>
+          <p class="subtitle">Swipe or use arrows to view our favorite photos together.</p>
+        </div>
+
+        <!-- 3D Interactive Memory Polaroid Deck with Real Uploaded Photos -->
+        <div class="polaroid-deck" id="polaroid-deck">
+          <div class="polaroid-card active" data-index="0">
+            <div class="polaroid-frame">
+              <div class="photo-img-wrap">
+                <img src="/src/assets/photo1.jpg" alt="Amna and Hassan together" class="polaroid-real-img" />
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-date">Chapter I</span>
+                <p class="caption-text">"My Safe Haven & Best Friend"</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="polaroid-card" data-index="1">
+            <div class="polaroid-frame">
+              <div class="photo-img-wrap">
+                <img src="/src/assets/photo2.jpg" alt="Amna and Hassan standing together" class="polaroid-real-img" />
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-date">Chapter II</span>
+                <p class="caption-text">"Every Moment With You Is Magic"</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="polaroid-card" data-index="2">
+            <div class="polaroid-frame">
+              <div class="photo-img-wrap">
+                <img src="/src/assets/photo3.jpg" alt="Amna and Hassan smiling" class="polaroid-real-img" />
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-date">Chapter III</span>
+                <p class="caption-text">"Forever & Always By Your Side"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-controls">
+          <button id="prev-memory-btn" class="glass-circle-btn">❮</button>
+          <span id="memory-counter" class="counter-text">1 / 3</span>
+          <button id="next-memory-btn" class="glass-circle-btn">❯</button>
+        </div>
+
+        <div class="center-btn-wrap">
+          <button id="goto-stage-4-btn" class="gold-shimmer-btn pulse">
+            <span>Read Amna's Letter 💖</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 4: GOLD-TRIMMED HEARTFELT LOVE LETTER & FIREWORKS -->
+    <section id="stage-4" class="stage-view">
+      <div class="stage-content love-letter-wrapper">
+        <div class="royal-letter-card">
+          <div class="letter-corner corner-tl"></div>
+          <div class="letter-corner corner-tr"></div>
+          <div class="letter-corner corner-bl"></div>
+          <div class="letter-corner corner-br"></div>
+
+          <div class="letter-header">
+            <span class="urdu-header" lang="ur">سالگرہ مبارک ہو، میری زندگی</span>
+            <h2 class="letter-salutation">To My Dearest Husband, Hassan</h2>
+            <div class="gold-divider"><span></span>❖<span></span></div>
+          </div>
+
+          <!-- Embedded Couple Photo Header in Letter -->
+          <div class="letter-mini-photo">
+            <img src="/src/assets/photo1.jpg" alt="Amna & Hassan" />
+          </div>
+
+          <div class="letter-body">
+            <p class="letter-quote">
+              "Happy Birthday to the man who holds a very special place in my heart. Life feels more beautiful, peaceful, and complete with you by my side. I pray Allah blesses you with a long, happy, and successful life, and keeps our bond filled with love and understanding. Thank you for being you. I’m truly blessed to call you my husband. Happy Birthday, my love!"
+            </p>
+          </div>
+
+          <div class="letter-footer">
+            <span class="sign-off-title">With All My Love & Prayers,</span>
+            <span class="signature-name">Amna</span>
+            <div class="heart-symbol">❤️</div>
+          </div>
+        </div>
+
+        <div class="stage-4-actions">
+          <button id="fireworks-trigger-btn" class="gold-shimmer-btn">
+            <span class="btn-icon">🎆</span>
+            <span>Launch Midnight Fireworks</span>
+          </button>
+          <button id="restart-experience-btn" class="glass-btn">
+            <span class="btn-icon">🔄</span>
+            <span>Replay 3D Card</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/scripts/app.js"></script>
 </body>
 </html>
